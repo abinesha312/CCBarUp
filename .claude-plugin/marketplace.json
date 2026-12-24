@@ -1,0 +1,5 @@
+{
+  "name": "ccbarup",
+  "owner": { "name": "abinesha312" },
+  "plugins": [{ "name": "ccbarup", "source": "./" }]
+}

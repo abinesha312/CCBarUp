@@ -1,0 +1,8 @@
+{
+  "name": "ccbarup",
+  "version": "0.1.0",
+  "description": "CCBarUp shows your Claude plan limits on one line under the Claude Code prompt: light blue on white, turning red near the limit",
+  "author": { "name": "abinesha312" },
+  "repository": "https://github.com/abinesha312/CCBarUp",
+  "types": "./types/index.d.ts"
+}
